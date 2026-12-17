@@ -1,4 +1,4 @@
-# MediBook — Doctor Booking System (React)
+# MediCare+ — Doctor Booking System (React)
 
 A full React application for browsing doctors, checking live availability, and
 booking appointments. Built with Vite + React Router, and designed as a
