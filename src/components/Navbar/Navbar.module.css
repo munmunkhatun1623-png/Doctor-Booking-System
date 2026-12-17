@@ -1,0 +1,56 @@
+.navbar {
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+.inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--color-primary);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.logoMark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 8px;
+  background: var(--color-primary);
+  color: white;
+  font-weight: 800;
+}
+
+.links {
+  display: flex;
+  gap: 24px;
+}
+
+.link,
+.activeLink {
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 6px 2px;
+  color: var(--color-text-muted);
+  border-bottom: 2px solid transparent;
+}
+
+.activeLink {
+  color: var(--color-primary);
+  border-bottom-color: var(--color-primary);
+}
